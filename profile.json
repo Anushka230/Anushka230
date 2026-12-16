@@ -1,0 +1,24 @@
+{
+  "username": "Anushka230",
+  "name": "Anushka Singh Jaiswal",
+  "accent": "#d7ff3c",
+  "roles": ["Full Stack Software Engineer", "IIT (BHU) Varanasi", "Java · Spring Boot · Angular"],
+  "chips": ["open to full stack / backend roles", "Java 21", "Angular 20"],
+  "headlines": [
+    "I build full-stack apps end to end.",
+    "Spring Boot APIs, PostgreSQL, Angular frontends.",
+    "Currently deepening microservices and system design."
+  ],
+  "about": "Full stack engineer from IIT (BHU) Varanasi. I build production-style applications end to end: REST APIs, relational data models, secure JWT auth, Dockerized deployments and responsive Angular frontends.",
+  "now": "deepening microservices and system design.",
+  "links": [
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/anushka-singh-jaiswal", "url": "https://www.linkedin.com/in/anushka-singh-jaiswal-900703242"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {"repo": "tandoor-house", "description": "Restaurant analytics dashboard over 930K+ POS rows, with live updates.", "language": "TypeScript", "language_color": "#3178c6"},
+    {"repo": "kahvi-salon", "description": "Salon site with online booking, SMS alerts and an admin dashboard.", "language": "TypeScript", "language_color": "#3178c6"},
+    {"repo": "kick-and-Fit", "description": "Sales analytics with drill-down reports and customer loyalty tagging.", "language": "Java", "language_color": "#b07219"}
+  ],
+  "tools": ["java", "spring", "angular", "ts", "postgres", "mongodb", "docker", "aws", "git"]
+}
