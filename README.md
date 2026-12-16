@@ -16,9 +16,10 @@
 
 <p align="center">
   <a href="https://github.com/Anushka230/tandoor-house"><img src="assets/project-1.svg" width="49%" alt="tandoor-house: Restaurant analytics dashboard over 930K+ POS rows, with live updates."></a>
-  <a href="https://github.com/Anushka230/kahvi-salon"><img src="assets/project-2.svg" width="49%" alt="kahvi-salon: Salon site with online booking, SMS alerts and an admin dashboard."></a>
-  <a href="https://github.com/Anushka230/kick-and-Fit"><img src="assets/project-3.svg" width="49%" alt="kick-and-Fit: Sales analytics with drill-down reports and customer loyalty tagging."></a>
-  <a href="https://github.com/Anushka230/carDekho"><img src="assets/project-4.svg" width="49%" alt="carDekho: Car research platform to compare cars by specs, price, mileage, safety and reviews."></a>
+  <a href="https://github.com/Anushka230/chaat-bar-dashboard"><img src="assets/project-2.svg" width="49%" alt="chaat-bar-dashboard: Restaurant dashboard for sales, orders, menu, payments and live POS sync."></a>
+  <a href="https://github.com/Anushka230/kahvi-salon"><img src="assets/project-3.svg" width="49%" alt="kahvi-salon: Salon site with online booking, SMS alerts and an admin dashboard."></a>
+  <a href="https://github.com/Anushka230/kick-and-Fit"><img src="assets/project-4.svg" width="49%" alt="kick-and-Fit: Sales analytics with drill-down reports and customer loyalty tagging."></a>
+  <a href="https://github.com/Anushka230/carDekho"><img src="assets/project-5.svg" width="49%" alt="carDekho: Car research platform to compare cars by specs, price, mileage, safety and reviews."></a>
 </p>
 
 <p align="center">

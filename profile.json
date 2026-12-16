@@ -17,6 +17,7 @@
   "work_subtitle": "things I built",
   "projects": [
     {"repo": "tandoor-house", "description": "Restaurant analytics dashboard over 930K+ POS rows, with live updates.", "language": "TypeScript", "language_color": "#3178c6"},
+    {"repo": "chaat-bar-dashboard", "description": "Restaurant dashboard for sales, orders, menu, payments and live POS sync.", "language": "Java", "language_color": "#b07219"},
     {"repo": "kahvi-salon", "description": "Salon site with online booking, SMS alerts and an admin dashboard.", "language": "TypeScript", "language_color": "#3178c6"},
     {"repo": "kick-and-Fit", "description": "Sales analytics with drill-down reports and customer loyalty tagging.", "language": "Java", "language_color": "#b07219"},
     {"repo": "carDekho", "description": "Car research platform to compare cars by specs, price, mileage, safety and reviews.", "language": "JavaScript", "language_color": "#f1e05a"}
